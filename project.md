@@ -45,7 +45,7 @@ Secret Trails {.text-center}
 </details>
 
 <details>
-<summary>Скриншоты · 5</summary>
+<summary>Скриншоты</summary>
 
 <p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/ST_Assets/main/screenshots/1.png" alt="Скриншот 1"></p>
 
