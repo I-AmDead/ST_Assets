@@ -4,6 +4,7 @@
     "name": "Biometric Watch",
     "description": "Optional files for the project.",
     "markdownFile": "addons/BiometricWatch.md",
+    "imageUrl": "https://raw.githubusercontent.com/I-AmDead/ST_Assets/refs/heads/main/addons/BiometricWatch.png",
     "version": "0.0",
     "downloadUrl": "https://github.com/I-AmDead/ST_Assets/releases/download/Addons/BiometricWatch.sq_addons"
   }
