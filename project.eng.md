@@ -62,4 +62,4 @@ Thanks to the creators of *Secret Paths*: antreg, dimos, Garry_Galler, Stalk15, 
 
 </details>
 
-[amk]: https://ap-pro.ru/forums/topic/13895-novyy-syuzhet-4-2025/
+[amk]: https://github.com/I-AmDead/Secret-Trails
