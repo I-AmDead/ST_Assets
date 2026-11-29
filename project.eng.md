@@ -1,4 +1,4 @@
-Secret Trails {.text-center}
+# Secret Trails {.text-center}
 
 <p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/Secret_Trails.png" alt="Secret Trails cover" style="width: 100%; max-width: 760px;"></p>
 
