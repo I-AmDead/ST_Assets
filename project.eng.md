@@ -10,7 +10,7 @@ Secret Trails {.text-center}
 
 <span style="color: #f0a25b;">**Project author**</span> · I am dead  
 <span style="color: #f0a25b;">**Engine**</span> · OGSR Engine  
-<span style="color: #f0a25b;">**AMK-based version**</span> · Open beta, December 14, 2025
+<span style="color: #f0a25b;">**Languages**</span> · Russian and English
 
 **Secret Trails** is a reworked version of *Secret Paths* built on OGSR Engine. Story episodes, graphics, and weapons have been updated, while engine improvements help make the game more stable.
 
@@ -23,8 +23,6 @@ Secret Trails {.text-center}
 - Updated weather, lighting, shaders, and textures.
 - Reworked the interface and weapon arsenal. Quick slots and an optional 3D PDA have been added.
 - Improved character behavior, revised stash contents, and updated Pripyat geometry.
-
-[More details in the project thread][amk].
 
 </details>
 
@@ -61,5 +59,3 @@ Secret Trails {.text-center}
 Thanks to the creators of *Secret Paths*: antreg, dimos, Garry_Galler, Stalk15, gruber, amik, and Ruvin. Special thanks to dan, the OGSR Engine developers, and everyone who helped test the project.
 
 </details>
-
-[amk]: https://github.com/I-AmDead/Secret-Trails
