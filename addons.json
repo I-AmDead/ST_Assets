@@ -2,7 +2,6 @@
   {
     "id": "BiometricWatch",
     "name": "Biometric Watch",
-    "description": "",
     "category": "Watch",
     "markdownFile": "addons/BiometricWatch/BiometricWatch.md",
     "imageUrl": "https://raw.githubusercontent.com/I-AmDead/ST_Assets/refs/heads/main/addons/BiometricWatch/BiometricWatch.png",
@@ -13,7 +12,6 @@
   {
     "id": "AutumnVegetation",
     "name": "Autumn Vegetation",
-    "description": "",
     "category": "Flora",
     "markdownFile": "addons/AutumnVegetation/AutumnVegetation.md",
     "imageUrl": "https://raw.githubusercontent.com/I-AmDead/ST_Assets/refs/heads/main/addons/AutumnVegetation/AutumnVegetation.png",
@@ -24,7 +22,6 @@
   {
     "id": "SummerVegetation",
     "name": "Summer Vegetation",
-    "description": "",
     "category": "Flora",
     "markdownFile": "addons/SummerVegetation/SummerVegetation.md",
     "imageUrl": "https://raw.githubusercontent.com/I-AmDead/ST_Assets/refs/heads/main/addons/SummerVegetation/SummerVegetation.png",
