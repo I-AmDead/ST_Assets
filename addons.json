@@ -10,6 +10,16 @@
   },
 
   {
+    "id": "VectorWatch",
+    "name": "Vector Watch",
+    "category": "Watch",
+    "markdownFile": "addons/VectorWatch/VectorWatch.md",
+    "imageUrl": "https://raw.githubusercontent.com/I-AmDead/ST_Assets/refs/heads/main/addons/VectorWatch/VectorWatch.png",
+    "version": "0.1",
+    "downloadUrl": "https://github.com/I-AmDead/ST_Assets/releases/download/Addons/VectorWatch.sq_addons"
+  },
+
+  {
     "id": "AutumnVegetation",
     "name": "Autumn Vegetation",
     "category": "Flora",
