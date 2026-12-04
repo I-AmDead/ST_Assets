@@ -1,12 +1,26 @@
-# Secret Trails {.text-center}
+::: project-name
+Secret Trails
+:::
 
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/Secret_Trails.png" alt="Обкладинка Secret Trails" style="width: 100%; max-width: 760px;"></p>
+::: card-image
+![Картка](https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/Secret_Trails.png)
+:::
+
+::: cover
+![Обкладинка](https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/Secret_Trails.png)
+:::
+
+::: screenshots
+![Скріншот 1](https://raw.githubusercontent.com/I-AmDead/ST_Assets/main/screenshots/1.png)
+![Скріншот 2](https://raw.githubusercontent.com/I-AmDead/ST_Assets/main/screenshots/2.png)
+![Скріншот 3](https://raw.githubusercontent.com/I-AmDead/ST_Assets/main/screenshots/3.png)
+![Скріншот 4](https://raw.githubusercontent.com/I-AmDead/ST_Assets/main/screenshots/4.png)
+![Скріншот 5](https://raw.githubusercontent.com/I-AmDead/ST_Assets/main/screenshots/5.png)
+:::
 
 ::: buttons
 [Discord](https://discord.gg/tQNPCEC469) [YouTube](https://www.youtube.com/@I-amdead) [GitHub](https://github.com/I-AmDead/Secret-Trails)
 :::
-
----
 
 <span style="color: #f0a25b;">**Автор проєкту**</span> · I am dead  
 <span style="color: #f0a25b;">**Платформа**</span> · OGSR Engine  
@@ -39,17 +53,6 @@
 <summary>Посилання для завантаження</summary>
 
 - **OGSR Store** — кнопка **Завантажити** внизу картки.
-
-</details>
-
-<details>
-<summary>Скріншоти</summary>
-
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/ST_Assets/main/screenshots/1.png" alt="Скріншот 1"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/ST_Assets/main/screenshots/2.png" alt="Скріншот 2"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/ST_Assets/main/screenshots/3.png" alt="Скріншот 3"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/ST_Assets/main/screenshots/4.png" alt="Скріншот 4"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/ST_Assets/main/screenshots/5.png" alt="Скріншот 5"></p>
 
 </details>
 

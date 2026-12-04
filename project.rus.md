@@ -1,12 +1,26 @@
-# Secret Trails {.text-center}
+::: project-name
+Secret Trails
+:::
 
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/Secret_Trails.png" alt="Обложка Secret Trails" style="width: 100%; max-width: 760px;"></p>
+::: card-image
+![Карточка](https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/Secret_Trails.png)
+:::
+
+::: cover
+![Обложка](https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/Secret_Trails.png)
+:::
+
+::: screenshots
+![Скриншот 1](https://raw.githubusercontent.com/I-AmDead/ST_Assets/main/screenshots/1.png)
+![Скриншот 2](https://raw.githubusercontent.com/I-AmDead/ST_Assets/main/screenshots/2.png)
+![Скриншот 3](https://raw.githubusercontent.com/I-AmDead/ST_Assets/main/screenshots/3.png)
+![Скриншот 4](https://raw.githubusercontent.com/I-AmDead/ST_Assets/main/screenshots/4.png)
+![Скриншот 5](https://raw.githubusercontent.com/I-AmDead/ST_Assets/main/screenshots/5.png)
+:::
 
 ::: buttons
 [Discord](https://discord.gg/tQNPCEC469) [YouTube](https://www.youtube.com/@I-amdead) [GitHub](https://github.com/I-AmDead/Secret-Trails)
 :::
-
----
 
 <span style="color: #f0a25b;">**Автор проекта**</span> · I am dead  
 <span style="color: #f0a25b;">**Платформа**</span> · OGSR Engine  
@@ -39,17 +53,6 @@
 <summary>Ссылки на скачивание</summary>
 
 - **OGSR Store** — кнопка **Скачать** внизу карточки.
-
-</details>
-
-<details>
-<summary>Скриншоты</summary>
-
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/ST_Assets/main/screenshots/1.png" alt="Скриншот 1"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/ST_Assets/main/screenshots/2.png" alt="Скриншот 2"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/ST_Assets/main/screenshots/3.png" alt="Скриншот 3"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/ST_Assets/main/screenshots/4.png" alt="Скриншот 4"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/ST_Assets/main/screenshots/5.png" alt="Скриншот 5"></p>
 
 </details>
 
