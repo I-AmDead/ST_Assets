@@ -107,6 +107,12 @@
       "title": "Update of 30.08.2026",
       "summary": "Updated FSR libraries and tooltips; fixed visual effects and other issues.",
       "content": "• Updated FSR libraries to version 3.1.2\n• Updated tooltips in the settings menu\n• Fixed possible glare when leaving dark interiors for outdoors\n• Fixed water reflection distance in foggy weather"
+    },
+    {
+      "category": "Update",
+      "title": "Update of 08.12.2026",
+      "summary": "Added 3D item icons, equipment comparison, and the CGNL NL545. Updated the interface, weapon movement, visual effects, and ammunition balance. Improved performance and fixed bugs.",
+      "content": "• Added 3D inventory icons for weapons, ammunition, artifacts, and other items\n• Added item stat comparison: pin an item to compare other items in the same category against it\n• Added quick item transfer by holding Alt and hovering over items\n• Added the CGNL NL545 chambered in 5.45×39 mm, available as a quest reward\n• Added a dedicated watch model for the exoskeleton\n• Added the ability to check your computer's local time on the watch by holding Alt\n• Updated several interface elements\n• Added smooth transitions when opening and closing various windows\n• Updated weapon and hand movement effects: inertia, strafing, jumping, leaning, and landing\n• Updated laser sights with reworked beam and surface dot rendering\n• Rebalanced ammunition: increased the damage of standard 5.56×45 rounds, 7.62×39 rounds, and buckshot; reduced the damage and range of 9×39 rounds\n• Increased DVL muzzle velocity and adjusted muzzle velocity and firing range for VSS-family weapons\n• Updated visual effects for injuries, low health, psy exposure, and anomalies\n• Updated sleep deprivation effects: the tired character's eyes begin to close and vision becomes blurred\n• Updated the appearance and animation of hit and kill markers\n• Updated reflection, blur, and depth-of-field processing\n• Optimized culling of objects hidden behind obstacles\n• Optimized vegetation processing and calculations related to models and NPC weapons\n• Fixed anti-aliasing behavior with optical scopes\n• Fixed issues with FSR 3\n• Fixed scope configurations on the Striker\n• Fixed suppressor positioning on the MP9\n• Fixed the display of grenades used by NPCs (false incoming grenade sounds)\n• Fixed several crashes involving items, containers, and the interface\n• Fixed item list updates and icon display issues"
     }
   ]
 }
